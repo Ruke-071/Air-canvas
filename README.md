@@ -1,12 +1,36 @@
-# Air-Canvas-project
-Computer vision project implemented with OpenCV
+# 🎨 Air Canvas using OpenCV
 
-Ever wanted to draw your imagination by just waiving your finger in air. In this post we will learn to build an Air Canvas which can draw anything on it by just capturing the motion of a coloured marker with camera. Here a coloured object at tip of finger is used as the marker.
+Air Canvas is a computer vision–based drawing application that allows users to draw in the air using simple hand movements. By tracking a colored marker placed on the fingertip through a webcam, the system translates real-time motion into on-screen drawings.
 
-We will be using the computer vision techniques of OpenCV to build this project. The preffered language is python due to its exhaustive libraries and easy to use syntax but understanding the basics it can be implemented in any OpenCV supported language.
+This project is built using OpenCV, leveraging fundamental computer vision techniques. While the concept can be implemented in any OpenCV-supported language, Python is used due to its simplicity and extensive library support.
 
-Here Colour Detection and tracking is used in order to achieve the objective. The colour marker in detected and a mask is produced. It includes the further steps of morphological operations on the mask produced which are Erosion and Dilation. Erosion reduces the impurities present in the mask and dilation further restores the eroded main mask.
+🧠 How It Works
 
+The webcam captures live video frames.
+
+A specific colored marker is detected using color detection techniques.
+
+A mask is generated for the detected color.
+
+Morphological operations such as erosion and dilation are applied:
+
+Erosion removes noise and small impurities from the mask.
+
+Dilation restores the main shape of the marker after erosion.
+
+The tracked movement of the marker is mapped to draw on a virtual canvas.
+
+🚀 Features
+
+Real-time air drawing
+
+Simple and intuitive interaction
+
+Uses basic OpenCV image processing techniques
+
+Lightweight and easy to extend
+
+This project demonstrates the practical use of computer vision for gesture-based interaction and serves as a great introduction to OpenCV-based tracking systems.
 # Algorithm
 
 1. Start reading the frames and convert the captured frames to HSV colour space.(Easy for colour detection)
@@ -18,4 +42,4 @@ Here Colour Detection and tracking is used in order to achieve the objective. Th
 
 Requirements: python3 , numpy , opencv installed on your system.
 
-<img src="https://raw.githubusercontent.com/infoaryan/Air-Canvas-project/master/Screenshots/sample_project_img1.png" width="800" height="400">
+
